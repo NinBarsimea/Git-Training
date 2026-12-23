@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    image: git-training:1.0
+    ports:
+      - "8080:80"

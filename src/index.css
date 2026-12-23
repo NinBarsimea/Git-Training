@@ -52,6 +52,7 @@ body {
 
 .app {
   flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -144,4 +145,152 @@ body {
   background-color: rgba(255, 255, 255, 0.15);
   padding: 0.6rem 1rem;
   border-radius: 0.5rem;
+}
+
+.factures {
+  box-sizing: border-box;
+  width: calc(100% - 3rem);
+  max-width: 1000px;
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  background-color: #ffffff;
+  color: #1e293b;
+}
+
+.factures-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.factures h1 {
+  font-size: 1.75rem;
+}
+
+.factures-empty {
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.factures table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.factures th,
+.factures td {
+  padding: 0.6rem 0.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.factures .amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.row-actions .btn + .btn {
+  margin-left: 0.5rem;
+}
+
+.btn {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+  color: #1e293b;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-primary {
+  border-color: #c2410c;
+  background-color: #c2410c;
+  color: #ffffff;
+}
+
+.btn-danger {
+  color: #b91c1c;
+}
+
+.statut {
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+}
+
+.statut-brouillon {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.statut-envoyee {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.statut-payee {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.facture-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  background-color: #f1f5f9;
+}
+
+.facture-form h2,
+.facture-form .form-error,
+.form-actions {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.facture-form h2 {
+  font-size: 1.1rem;
+}
+
+.facture-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.9rem;
+}
+
+.facture-form input,
+.facture-form select {
+  box-sizing: border-box;
+  width: 100%;
+  height: 2.4rem;
+  padding: 0 0.6rem;
+  border: 1px solid #94a3b8;
+  border-radius: 0.4rem;
+  background-color: #ffffff;
+  color: inherit;
+  font: inherit;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.factures .form-error {
+  color: #b91c1c;
+  opacity: 1;
 }

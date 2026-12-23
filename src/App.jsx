@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import Factures from './Factures.jsx'
 
 const VERSION = '3.0'
 
@@ -95,7 +96,7 @@ export default function App() {
         </nav>
       </aside>
       <main className="app">
-        <h1>{activeTab}</h1>
+        {activeTab === 'Factures' ? <Factures /> : <h1>{activeTab}</h1>}
         {activeTab === 'Clients' ? <Clients /> : <p>Version {VERSION}</p>}
       </main>
     </div>

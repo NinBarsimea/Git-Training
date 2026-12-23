@@ -1,4 +1,4 @@
-const VERSION = '1.0'
+const VERSION = '2.0'
 
 export default function App() {
   return (
